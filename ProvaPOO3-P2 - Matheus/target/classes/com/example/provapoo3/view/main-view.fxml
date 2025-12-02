@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import java.net.URL?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.provapoo3.controller.MainController">
+    <stylesheets>
+        <URL value="@styles.css" />
+    </stylesheets>
+
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="ALL_TABS">
+            <tabs>
+                <Tab text="Início" closable="false">
+                    <content>
+                        <VBox alignment="CENTER" spacing="20.0" style="-fx-background-color: -app-bg-main;">
+                            <Label styleClass="header-label" style="-fx-font-size: 32px; -fx-text-fill: -app-primary;" text="Sistema Acadêmico" />
+                            <Label style="-fx-font-size: 16px; -fx-text-fill: -app-text-muted;" text="Selecione uma opção no menu superior para abrir uma nova aba." />
+                        </VBox>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+</BorderPane>
